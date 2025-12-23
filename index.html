@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hex Web Stack Reverse Engineering Tool</title>
+  <link rel="manifest" href="/manifest.json">
+  <script src="tailwind.css.js"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            blue: {
+              400: '#60a5fa',
+              900: '#0b2a5b'
+            }
+          }
+        }
+      }
+    }
+  </script>
+  <!-- <link rel="stylesheet" href="/style.css"> -->
+  <meta name="theme-color" content="#000000">
+</head>
+<body>
+  <div id="root"></div>
+  <script type="module" src="/main.tsx"></script>
+</body>
+</html>
